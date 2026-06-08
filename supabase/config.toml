@@ -1,0 +1,4 @@
+project_id = "ibqwwedxwfxpictutair"
+
+[functions.farm-assistant]
+verify_jwt = false
